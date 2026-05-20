@@ -1,0 +1,4 @@
+[submodule "external/pbg-yalla"]
+	path = external/pbg-yalla
+	url = https://github.com/vivarium-collective/pbg-yalla.git
+	branch = main
