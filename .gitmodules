@@ -2,3 +2,7 @@
 	path = external/pbg-yalla
 	url = https://github.com/vivarium-collective/pbg-yalla.git
 	branch = main
+[submodule "external/pbg-medyan"]
+	path = external/pbg-medyan
+	url = https://github.com/vivarium-collective/pbg-medyan.git
+	branch = main

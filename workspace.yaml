@@ -23,3 +23,14 @@ imports:
     installed: true
     install_path: /Users/alexanderpatrie/vivarium/workspaces/test4/external/pbg-yalla
     package: pbg_yalla
+  pbg-medyan:
+    source: https://github.com/vivarium-collective/pbg-medyan.git
+    ref: main
+    mode: reference
+    path: external/pbg-medyan
+    description: 'Process-bigraph wrapper for the MEDYAN cytoskeleton simulator: pure-Python
+      re-implementation + a subprocess-driven bridge to the real MEDYAN C++ binary
+      (with checkpoint-restart and HDF5 vesicle support).'
+    installed: true
+    install_path: /Users/alexanderpatrie/vivarium/workspaces/test4/external/pbg-medyan
+    package: pbg_medyan

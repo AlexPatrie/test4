@@ -18,6 +18,7 @@ dependencies = [
     # serve` CLI invoked by scripts/serve.sh.
     "vivarium-dashboard",
     "pbg_yalla",
+    "pbg_medyan",
 ]
 
 [project.optional-dependencies]
@@ -35,5 +36,6 @@ build-backend = "hatchling.build"
 bypass-selection = true
 
 [tool.uv.sources]
+pbg_medyan = { path = "external/pbg-medyan", editable = true }
 pbg_yalla = { path = "external/pbg-yalla", editable = true }
 vivarium-dashboard = { path = "/Users/alexanderpatrie/vivarium-app/vivarium-dashboard", editable = true }
